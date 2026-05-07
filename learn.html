@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Learn — Wealth Sim</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+<script src="js/theme.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav">
+    <a href="index.html" class="brand">
+      <svg class="brand-mark" viewBox="0 0 56 56" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <rect x="0" y="0" width="56" height="56" rx="12" fill="var(--accent)"/>
+        <line x1="28" y1="46" x2="28" y2="22" stroke="var(--accent-contrast)" stroke-width="2" stroke-linecap="round"/>
+        <line x1="28" y1="32" x2="22" y2="26" stroke="var(--accent-contrast)" stroke-width="1.5" stroke-linecap="round"/>
+        <line x1="28" y1="32" x2="34" y2="26" stroke="var(--accent-contrast)" stroke-width="1.5" stroke-linecap="round"/>
+        <line x1="28" y1="26" x2="20" y2="20" stroke="var(--accent-contrast)" stroke-width="1.5" stroke-linecap="round"/>
+        <line x1="28" y1="26" x2="36" y2="20" stroke="var(--accent-contrast)" stroke-width="1.5" stroke-linecap="round"/>
+        <circle cx="20" cy="20" r="3" fill="var(--accent-contrast)"/>
+        <circle cx="36" cy="20" r="3" fill="var(--accent-contrast)"/>
+        <circle cx="22" cy="26" r="2.5" fill="var(--accent-contrast)"/>
+        <circle cx="34" cy="26" r="2.5" fill="var(--accent-contrast)"/>
+        <circle cx="28" cy="14" r="3.5" fill="var(--accent-contrast)"/>
+        <line x1="22" y1="48" x2="34" y2="48" stroke="var(--accent-contrast)" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+      Wealth Sim
+    </a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="learn.html" class="active">Learn</a>
+      <a href="play.html">Play</a>
+      <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme" title="Toggle light/dark mode">
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="container">
+    <div class="learn-layout">
+
+      <aside class="learn-nav">
+        <h4>On this page</h4>
+        <ul>
+          <li><a href="#what">What is wealth management?</a></li>
+          <li><a href="#clients">Who are the clients?</a></li>
+          <li><a href="#networth">Understanding net worth</a></li>
+          <li><a href="#risk">Risk and return</a></li>
+          <li><a href="#horizon">Time horizon</a></li>
+          <li><a href="#assets">Asset types</a></li>
+          <li><a href="#diversify">Why diversify</a></li>
+          <li><a href="#news">Reading the news</a></li>
+          <li><a href="#glossary">Quick glossary</a></li>
+        </ul>
+        <div style="margin-top: 32px;">
+          <a href="play.html" class="btn btn-primary btn-block">Ready to play →</a>
+        </div>
+      </aside>
+
+      <article class="learn-content">
+
+        <header style="margin-bottom: 32px;">
+          <h1>The basics, in plain English</h1>
+          <p class="text-muted" style="font-size: 17px; margin-top: 8px;">
+            You don't need a finance degree to play this game — but knowing a few core ideas will make it much more interesting. This page walks through them, no jargon required.
+          </p>
+        </header>
+
+        <section id="what">
+          <h2>What is wealth management?</h2>
+          <p>Wealth management is what financial professionals do for people who have a lot of money — usually $1 million or more in investable assets. Their job isn't really about picking hot stocks. It's about helping the client figure out what they actually want their money to do, and then building a plan to get there.</p>
+          <p>A wealth manager spends most of their time on three things:</p>
+          <ul>
+            <li><strong>Understanding the client</strong> — their goals, family situation, how worried they get when markets fall</li>
+            <li><strong>Building the right portfolio</strong> — choosing how to split the money across different kinds of investments</li>
+            <li><strong>Adjusting over time</strong> — as life changes, as markets move, as the client gets older</li>
+          </ul>
+          <div class="callout">
+            <strong>The big idea:</strong> A great wealth manager can lose money in a bad year and still keep their client. A bad wealth manager can make money in a great year and still lose their client. The relationship matters more than any single investment.
+          </div>
+        </section>
+
+        <section id="clients">
+          <h2>Who are the clients?</h2>
+          <p>Wealth management clients usually fall into a few groups:</p>
+          <ul>
+            <li><strong>High net worth individuals</strong> — typically $1 million to $30 million in investable assets. Think successful doctors, lawyers, business owners, or executives.</li>
+            <li><strong>Very high net worth</strong> — $5 million to $30 million. Often people who sold a business or have decades of savings.</li>
+            <li><strong>Ultra-high net worth</strong> — $30 million and up. Founders, heirs, top executives. Often work with a "family office" — a private team that handles everything.</li>
+          </ul>
+          <p>In this game, your clients range from a young recent inheritor with $8M to a multi-generational family office with $145M. Their needs, goals, and personalities are all different — and your portfolio should be too.</p>
+        </section>
+
+        <section id="networth">
+          <h2>Understanding net worth</h2>
+          <p>Net worth is simple: <strong>everything you own minus everything you owe</strong>. If you own a $2M house with a $400K mortgage, that house contributes $1.6M to your net worth.</p>
+          <p>For wealth managers, what matters most is <em>investable</em> net worth — the money you can actually move around and invest. A client's primary home, art collection, or family business usually doesn't count, because they can't easily turn it into cash without big consequences.</p>
+          <div class="callout">
+            <strong>Quick example:</strong> A client says they're worth $20M. But $12M is in their family business they can't sell, $3M is their primary home, and $5M is in liquid investments. Their <em>investable</em> net worth is really $5M — that's what you're managing.
+          </div>
+        </section>
+
+        <section id="risk">
+          <h2>Risk and return</h2>
+          <p>The most important rule in investing: <strong>higher returns come with higher risk</strong>. There's no such thing as a free lunch.</p>
+          <p>Stocks have historically returned about 10% per year on average — but they can fall 30% or more in a bad year. Bonds typically return around 4-5% per year, with much smaller swings. Cash returns almost nothing, but you'll never lose it (in a savings account).</p>
+          <p>Different clients can handle different amounts of risk. A 30-year-old with steady income can probably ride out a bad year — they have decades to recover. A 75-year-old retiree living off their portfolio can't afford a 30% drop the year they need to pay for healthcare.</p>
+          <div class="callout">
+            <strong>Risk tolerance</strong> isn't just about willingness — it's also about <em>need</em>. A young person might say they want low risk, but if they're saving for retirement 40 years away, taking some risk is actually safer in the long run. Your job is to help match the portfolio to what the client actually needs, not just what they say they want.
+          </div>
+        </section>
+
+        <section id="horizon">
+          <h2>Time horizon</h2>
+          <p>Time horizon means: how long until you need the money? It's the single biggest factor in how a portfolio should be built.</p>
+          <p>If you need money in 1 year, it should be in cash or very short-term bonds — markets can drop sharply in any given year, and you can't afford to be unlucky. If you don't need it for 30 years, you can mostly ignore short-term moves and focus on long-term growth.</p>
+          <p>Many clients have <strong>multiple time horizons</strong> at once. They might need:</p>
+          <ul>
+            <li>$100K next year for a renovation</li>
+            <li>$500K in 5 years for kids' college</li>
+            <li>$2M starting in 20 years for retirement</li>
+            <li>The rest left over for grandchildren in 50+ years</li>
+          </ul>
+          <p>Each pile needs a different mix of investments. This is sometimes called "bucket investing."</p>
+        </section>
+
+        <section id="assets">
+          <h2>Asset types</h2>
+          <p>The game uses five basic asset types — these are the building blocks of pretty much every portfolio.</p>
+
+          <h3 style="margin-top: 24px;">Stocks</h3>
+          <p class="muted">Tiny pieces of ownership in companies. When the company does well, the stock value usually goes up. Long-term, stocks have grown faster than anything else — but they can drop 20-50% in a bad year. Best for long horizons.</p>
+
+          <h3 style="margin-top: 24px;">Bonds</h3>
+          <p class="muted">Loans to companies or governments. They pay you interest and give your money back at the end. Bonds are steadier than stocks and provide reliable income — but they don't grow as much over time. They tend to do well when stocks struggle.</p>
+
+          <h3 style="margin-top: 24px;">Real estate</h3>
+          <p class="muted">Property — homes, apartment buildings, office space. You can buy buildings directly or invest in funds that own them. Real estate tends to keep up with inflation and provides rental income, but it has its own ups and downs.</p>
+
+          <h3 style="margin-top: 24px;">Alternatives</h3>
+          <p class="muted">Anything that isn't stocks, bonds, or real estate. Includes private companies (private equity), hedge funds, gold, art, and other "different" investments. They often help when traditional markets are struggling, but they're more complicated and less liquid.</p>
+
+          <h3 style="margin-top: 24px;">Cash & savings</h3>
+          <p class="muted">Money in a high-yield savings account, money market fund, or short-term Treasury bills. Safe, available immediately, but barely grows. Useful for short-term needs and as "dry powder" to invest when opportunities come up.</p>
+        </section>
+
+        <section id="diversify">
+          <h2>Why diversify</h2>
+          <p>Diversification is just a fancy word for "don't put all your eggs in one basket." The idea is that different investments behave differently, so when one zig, another zags.</p>
+          <p>If you put 100% of a client's money into stocks and the market drops 35%, they lose 35%. If you put it 60% in stocks and 40% in bonds, you might lose only 15% — because bonds often rise when stocks fall.</p>
+          <p>This isn't about being scared. It's about being honest: <strong>nobody can reliably predict which asset will do best next year</strong>. Holding several different types means you're never completely wrong.</p>
+          <div class="callout">
+            <strong>In the game:</strong> The "satisfaction" score rewards portfolios that match the client's needs — not just portfolios that happened to make money. A 100% stocks bet that returned 15% is still a bad allocation for a 75-year-old retiree, because they couldn't have stomached a bad year. Real wealth managers think the same way.
+          </div>
+        </section>
+
+        <section id="news">
+          <h2>Reading the news</h2>
+          <p>The game throws a news event at you every month. Here's a quick guide to what those usually mean:</p>
+          <ul>
+            <li><strong>"Fed raises/cuts interest rates"</strong> — When the Federal Reserve changes rates, it ripples through everything. Lower rates usually help stocks, bonds, and real estate. Higher rates usually hurt them but help savers.</li>
+            <li><strong>"Inflation came in hot/cool"</strong> — Inflation is when prices go up. Hot inflation hurts bonds (their fixed payments are worth less). Real estate and commodities tend to keep up with inflation better.</li>
+            <li><strong>"Recession fears"</strong> — Recession means the economy is shrinking. Stocks usually fall, bonds usually rally as people seek safety. Real estate can struggle if people lose jobs.</li>
+            <li><strong>"Tech selloff" or "AI boom"</strong> — Sector-specific events affect stock-heavy portfolios most. Diversification across sectors and asset types softens the impact.</li>
+            <li><strong>"Geopolitical conflict"</strong> — Wars, trade disputes, and political instability often make markets nervous. Gold and certain alternatives sometimes benefit; risk assets fall.</li>
+          </ul>
+        </section>
+
+        <section id="glossary">
+          <h2>Quick glossary</h2>
+          <div class="glossary-grid">
+            <div class="glossary-item">
+              <h4>Portfolio</h4>
+              <p>The full collection of investments you hold. A "diversified portfolio" includes several different types.</p>
+            </div>
+            <div class="glossary-item">
+              <h4>Allocation</h4>
+              <p>How a portfolio is split. "60/40" means 60% stocks, 40% bonds — a classic balanced allocation.</p>
+            </div>
+            <div class="glossary-item">
+              <h4>Return</h4>
+              <p>How much your investment grew (or shrank) over a period. Usually shown as a percentage.</p>
+            </div>
+            <div class="glossary-item">
+              <h4>Volatility</h4>
+              <p>How much an investment's value bounces around. Stocks are volatile; cash is not.</p>
+            </div>
+            <div class="glossary-item">
+              <h4>Liquidity</h4>
+              <p>How easily you can turn an investment into cash. Stocks are very liquid; private real estate is not.</p>
+            </div>
+            <div class="glossary-item">
+              <h4>Inflation</h4>
+              <p>When prices rise over time. Reduces the value of cash and fixed payments like bond interest.</p>
+            </div>
+            <div class="glossary-item">
+              <h4>Interest rate</h4>
+              <p>The cost of borrowing money. Set largely by the Federal Reserve. Affects almost every investment.</p>
+            </div>
+            <div class="glossary-item">
+              <h4>Recession</h4>
+              <p>When the economy shrinks for two quarters or more. Usually bad for stocks, often good for high-quality bonds.</p>
+            </div>
+            <div class="glossary-item">
+              <h4>Bull market</h4>
+              <p>An extended period when prices are rising. The opposite is a "bear market."</p>
+            </div>
+            <div class="glossary-item">
+              <h4>Treasury bonds</h4>
+              <p>Bonds issued by the U.S. government. Considered the safest investment in the world.</p>
+            </div>
+            <div class="glossary-item">
+              <h4>REIT</h4>
+              <p>Real Estate Investment Trust. A company that owns property and trades like a stock — easy way to add real estate exposure.</p>
+            </div>
+            <div class="glossary-item">
+              <h4>Hedge fund</h4>
+              <p>A private investment fund for wealthy clients that uses complex strategies. Lumped under "alternatives."</p>
+            </div>
+          </div>
+        </section>
+
+        <section style="text-align: center; padding: 32px 0;">
+          <h2 style="margin-bottom: 12px;">Ready to try it?</h2>
+          <p class="text-muted mb-2">The best way to learn this stuff is to do it.</p>
+          <a href="play.html" class="btn btn-primary btn-large">Start playing →</a>
+        </section>
+
+      </article>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="container">
+    Wealth Sim · A learning project · Not financial advice
+  </div>
+</footer>
+
+</body>
+</html>

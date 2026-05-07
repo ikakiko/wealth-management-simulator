@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wealth Sim — Learn wealth management by doing it</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+<script src="js/theme.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav">
+    <a href="index.html" class="brand">
+      <svg class="brand-mark" viewBox="0 0 56 56" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <rect x="0" y="0" width="56" height="56" rx="12" fill="var(--accent)"/>
+        <line x1="28" y1="46" x2="28" y2="22" stroke="var(--accent-contrast)" stroke-width="2" stroke-linecap="round"/>
+        <line x1="28" y1="32" x2="22" y2="26" stroke="var(--accent-contrast)" stroke-width="1.5" stroke-linecap="round"/>
+        <line x1="28" y1="32" x2="34" y2="26" stroke="var(--accent-contrast)" stroke-width="1.5" stroke-linecap="round"/>
+        <line x1="28" y1="26" x2="20" y2="20" stroke="var(--accent-contrast)" stroke-width="1.5" stroke-linecap="round"/>
+        <line x1="28" y1="26" x2="36" y2="20" stroke="var(--accent-contrast)" stroke-width="1.5" stroke-linecap="round"/>
+        <circle cx="20" cy="20" r="3" fill="var(--accent-contrast)"/>
+        <circle cx="36" cy="20" r="3" fill="var(--accent-contrast)"/>
+        <circle cx="22" cy="26" r="2.5" fill="var(--accent-contrast)"/>
+        <circle cx="34" cy="26" r="2.5" fill="var(--accent-contrast)"/>
+        <circle cx="28" cy="14" r="3.5" fill="var(--accent-contrast)"/>
+        <line x1="22" y1="48" x2="34" y2="48" stroke="var(--accent-contrast)" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+      Wealth Sim
+    </a>
+    <div class="nav-links">
+      <a href="index.html" class="active">Home</a>
+      <a href="learn.html">Learn</a>
+      <a href="play.html">Play</a>
+      <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme" title="Toggle light/dark mode">
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="container">
+    <section class="hero">
+      <div class="hero-eyebrow">A simulation, not a stock-picking game</div>
+      <h1>Learn what wealth managers actually do — by doing it.</h1>
+      <p class="hero-sub">Take on real-feeling clients with real-feeling money. React to news. Build portfolios. See how your decisions play out over months and years.</p>
+      <div class="hero-actions">
+        <a href="play.html" class="btn btn-primary btn-large">Start playing →</a>
+        <a href="learn.html" class="btn btn-secondary btn-large">Learn the basics first</a>
+      </div>
+    </section>
+  </div>
+
+  <div class="container">
+    <section class="section">
+      <h2 class="section-title">What you'll do in the game</h2>
+      <p class="section-sub">No prior finance background needed.</p>
+      <div class="feature-grid">
+        <div class="card feature-card">
+          <div class="feature-icon">1</div>
+          <h3>Meet your client</h3>
+          <p>Each client has a unique story — a tech founder, a retired surgeon, a recent inheritor. You'll see their net worth, life situation, goals, and how comfortable they are with risk.</p>
+        </div>
+        <div class="card feature-card">
+          <div class="feature-icon">2</div>
+          <h3>Build their portfolio</h3>
+          <p>Choose how to split their money across stocks, bonds, real estate, alternatives, and cash. The right mix depends on what your client actually needs.</p>
+        </div>
+        <div class="card feature-card">
+          <div class="feature-icon">3</div>
+          <h3>React to the world</h3>
+          <p>Markets move month by month. The Fed raises rates. A regional bank fails. AI booms. Your portfolio reacts — and you'll learn why.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">How it works</h2>
+      <p class="section-sub">A 3-year client engagement, played one month at a time.</p>
+      <div class="steps">
+        <div class="step">
+          <div class="step-num">1</div>
+          <h4>Create a career slot</h4>
+          <p>Like Minecraft worlds. Save up to 6 separate playthroughs to compare strategies.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <h4>Pick from 3 clients</h4>
+          <p>Each randomly drawn from a pool with different needs, ages, and wealth levels.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <h4>Set your allocation</h4>
+          <p>Drag the sliders for each asset class. Use a preset or build your own from scratch.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">4</div>
+          <h4>Advance month by month</h4>
+          <p>Each click is a new month. See news events, your portfolio's reaction, and what it teaches.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="card card-padded text-center">
+        <h2 style="margin-bottom: 12px;">Continue where you left off</h2>
+        <p class="text-muted mb-2">Your saves live in this browser. Pick up an in-progress career or start a new one.</p>
+        <div id="saves-preview" style="margin: 24px 0;"></div>
+        <a href="play.html" class="btn btn-primary">Open careers</a>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="container">
+    Wealth Sim · A learning project · Not financial advice
+  </div>
+</footer>
+
+<script src="js/data.js"></script>
+<script src="js/storage.js"></script>
+<script>
+// Show recent saves on home page
+(function() {
+  const slots = Storage.getAllSlots();
+  const ids = Object.keys(slots).sort((a,b) => slots[b].lastPlayed - slots[a].lastPlayed).slice(0, 3);
+  const container = document.getElementById('saves-preview');
+  if (ids.length === 0) {
+    container.innerHTML = '<p class="text-muted" style="font-size:14px;">No saved careers yet. Start your first one to see it here.</p>';
+    return;
+  }
+  container.style.display = 'grid';
+  container.style.gridTemplateColumns = 'repeat(auto-fit, minmax(200px, 1fr))';
+  container.style.gap = '12px';
+  container.style.maxWidth = '700px';
+  container.style.margin = '24px auto';
+  ids.forEach(id => {
+    const s = slots[id];
+    const ret = ((s.portfolioValue/s.initialValue)-1)*100;
+    const card = document.createElement('div');
+    card.style.cssText = 'background: var(--surface-2); padding: 14px; border-radius: var(--radius-sm); text-align: left;';
+    card.innerHTML = `
+      <div style="font-weight:600;font-size:14px;margin-bottom:4px;">${s.name.replace(/[<>]/g,'')}</div>
+      <div style="font-size:12px;color:var(--text-muted);margin-bottom:8px;">${s.client.name.replace(/[<>]/g,'')}</div>
+      <div style="font-size:13px;">Month ${s.currentMonth}/${GAME_CONFIG.totalMonths} · <span style="color:${ret>=0?'var(--success)':'var(--danger)'};font-weight:500;">${fmtPct(ret)}</span></div>
+    `;
+    container.appendChild(card);
+  });
+})();
+</script>
+
+</body>
+</html>
