@@ -40,6 +40,9 @@
     btn.addEventListener('click', function() {
       const current = document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
       const next = current === 'dark' ? 'light' : 'dark';
+      // Trigger spin animation
+      btn.classList.add('spinning');
+      setTimeout(function() { btn.classList.remove('spinning'); }, 400);
       applyTheme(next);
       saveTheme(next);
       // Notify the rest of the app — used to redraw the chart

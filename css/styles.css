@@ -1701,3 +1701,240 @@ footer {
   justify-content: center;
   margin-top: 24px;
 }
+
+/* ============ v5 — Micro-interactions ============
+ * Subtle tactile feedback. Inspired by Linear / Stripe.
+ * Everything ~150-250ms, low motion, no bounce. */
+
+/* === 1. Buttons: hover lift + press feedback === */
+.btn {
+  transition: background-color 0.15s ease, color 0.15s ease,
+              transform 0.12s ease, box-shadow 0.15s ease,
+              border-color 0.15s ease;
+  will-change: transform;
+}
+
+.btn-primary {
+  box-shadow: 0 1px 2px rgba(0,0,0,0.06), 0 0 0 0 rgba(139, 105, 20, 0);
+}
+.btn-primary:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.10), 0 0 0 3px rgba(200, 153, 56, 0.08);
+}
+.btn-primary:active {
+  transform: translateY(0);
+  box-shadow: 0 1px 2px rgba(0,0,0,0.08), 0 0 0 0 rgba(139, 105, 20, 0);
+  transition-duration: 0.08s;
+}
+
+.btn-secondary:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+}
+.btn-secondary:active {
+  transform: translateY(0);
+  transition-duration: 0.08s;
+}
+
+.btn-large:hover { transform: translateY(-1px); }
+.btn-large:active { transform: translateY(0); }
+
+.btn-ghost:hover { transform: none; box-shadow: none; }
+.btn-ghost:active { transform: scale(0.96); }
+.btn-danger:active { transform: translateY(1px); }
+
+/* === 2. Card press feedback === */
+.slot-card:not(.empty):active,
+.client-pick-card:active {
+  transform: scale(0.985);
+  transition: transform 0.08s ease;
+}
+
+.slot-card.empty:active {
+  transform: scale(0.97);
+  transition: transform 0.08s ease;
+}
+
+.preset-btn {
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease, transform 0.1s ease;
+}
+.preset-btn:active {
+  transform: scale(0.97);
+  transition-duration: 0.06s;
+}
+
+.advisor-q {
+  transition: background-color 0.12s ease, color 0.12s ease, border-color 0.12s ease, transform 0.1s ease;
+}
+.advisor-q:active {
+  transform: scale(0.98);
+  transition-duration: 0.06s;
+}
+
+.advisor-toggle:active {
+  transform: translateY(0) scale(0.97);
+  transition-duration: 0.08s;
+}
+
+/* === 3. Page entrance fade === */
+/* Triggered by class on <body> via theme.js or inline script */
+@keyframes pageFadeIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+body {
+  animation: pageFadeIn 0.28s ease-out;
+}
+
+/* Disable the body fade if user prefers reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  body { animation: none; }
+}
+
+/* === 4. Card entrance stagger === */
+@keyframes cardFadeUp {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.slots-grid > .slot-card,
+.client-pick-grid > .client-pick-card,
+.feature-grid > .feature-card,
+.steps > .step {
+  animation: cardFadeUp 0.32s ease-out both;
+}
+
+/* Stagger the children — index-based delays */
+.slots-grid > .slot-card:nth-child(1),
+.client-pick-grid > .client-pick-card:nth-child(1),
+.feature-grid > .feature-card:nth-child(1),
+.steps > .step:nth-child(1)   { animation-delay: 0.02s; }
+.slots-grid > .slot-card:nth-child(2),
+.client-pick-grid > .client-pick-card:nth-child(2),
+.feature-grid > .feature-card:nth-child(2),
+.steps > .step:nth-child(2)   { animation-delay: 0.07s; }
+.slots-grid > .slot-card:nth-child(3),
+.client-pick-grid > .client-pick-card:nth-child(3),
+.feature-grid > .feature-card:nth-child(3),
+.steps > .step:nth-child(3)   { animation-delay: 0.12s; }
+.slots-grid > .slot-card:nth-child(4),
+.steps > .step:nth-child(4)   { animation-delay: 0.17s; }
+.slots-grid > .slot-card:nth-child(5)   { animation-delay: 0.22s; }
+.slots-grid > .slot-card:nth-child(6)   { animation-delay: 0.27s; }
+
+@media (prefers-reduced-motion: reduce) {
+  .slots-grid > .slot-card,
+  .client-pick-grid > .client-pick-card,
+  .feature-grid > .feature-card,
+  .steps > .step {
+    animation: none;
+  }
+}
+
+/* === 5. Slider thumb: grab feedback === */
+.alloc-row input[type=range]::-webkit-slider-thumb {
+  transition: transform 0.12s ease, box-shadow 0.15s ease, background-color 0.15s ease;
+}
+.alloc-row input[type=range]::-moz-range-thumb {
+  transition: transform 0.12s ease, box-shadow 0.15s ease, background-color 0.15s ease;
+}
+
+.alloc-row input[type=range]:hover::-webkit-slider-thumb {
+  transform: scale(1.15);
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+.alloc-row input[type=range]:hover::-moz-range-thumb {
+  transform: scale(1.15);
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+.alloc-row input[type=range]:active::-webkit-slider-thumb {
+  transform: scale(1.3);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.22), 0 0 0 6px rgba(200, 153, 56, 0.12);
+}
+.alloc-row input[type=range]:active::-moz-range-thumb {
+  transform: scale(1.3);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.22), 0 0 0 6px rgba(200, 153, 56, 0.12);
+}
+
+/* === 6. Theme toggle icon rotation === */
+.theme-toggle svg {
+  transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.2s ease;
+}
+
+.theme-toggle:active {
+  transform: scale(0.92);
+  transition: transform 0.1s ease;
+}
+
+/* When toggling, give the icons a quick spin */
+.theme-toggle.spinning .icon-sun,
+.theme-toggle.spinning .icon-moon {
+  transform: rotate(180deg);
+}
+
+/* === 7. Nav links underline grow === */
+.nav-links a {
+  position: relative;
+  transition: color 0.15s ease;
+}
+.nav-links a::after {
+  content: '';
+  position: absolute;
+  bottom: -6px;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: var(--accent);
+  border-radius: 1px;
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: transform 0.2s ease;
+}
+.nav-links a:hover::after,
+.nav-links a.active::after {
+  transform: scaleX(1);
+}
+.nav-links a:hover { text-decoration: none; }
+
+/* === 8. Brand mark subtle hover === */
+.brand {
+  transition: opacity 0.15s ease;
+}
+.brand:hover {
+  opacity: 0.85;
+  text-decoration: none;
+}
+.brand-mark {
+  transition: transform 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.brand:hover .brand-mark {
+  transform: rotate(-4deg) scale(1.04);
+}
+
+/* === 9. Smooth focus rings for keyboard nav === */
+button:focus-visible,
+a:focus-visible,
+input:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* === 10. News card slide-in === */
+@keyframes newsSlideIn {
+  from { opacity: 0; transform: translateX(-8px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+.news-card {
+  animation: newsSlideIn 0.32s ease-out;
+}
+
+.recap-card {
+  animation: cardFadeUp 0.32s ease-out 0.1s both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .news-card, .recap-card { animation: none; }
+}
